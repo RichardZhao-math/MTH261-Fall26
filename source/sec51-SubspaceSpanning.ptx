@@ -379,7 +379,7 @@
     <p>
       But what about the other two fundamental subspaces? 
       They are actually the null space and column space of the transpose of the matrix!
-      <ol marker="">
+      <ul marker="">
         <li>
           <p>
             The <term>row space</term> of a matrix <m>A</m> is the column space of the transpose of <m>A</m>, denoted <m>\Col A^T</m>.
@@ -390,7 +390,7 @@
             The <term>left null space</term> of a matrix <m>A</m> is the null space of the transpose of <m>A</m>, denoted <m>\Nul A^T</m>.
           </p>
         </li>
-      </ol>
+      </ul>
       As you can imagine, if we master the null space and column space of a matrix, then we can easily understand the row space and left null space by just looking at the transpose of the matrix! 
       Hence, we will be focusing on the null space and column space in this section (and the next section). 
     </p>
