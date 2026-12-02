@@ -3526,14 +3526,14 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "A.3",
   "title": "Final Review",
-  "body": " Final Review   The final exam will be cumulative, which means it is a fair shot for me to ask anything we covered this term on the final exam (minus the abstract vector space thing in the last chapter). Below are the sections we covered after the two midterm exams:    Orthogonality     Rank of a Matrix     Eigenvalues and Eigenvectors     Diagonalization   On this page, you will find review problems that addresses the aforementioned sections. The final answers are included for each problem. Make sure you spend some time working through these problems and understanding how things work!   Note: For review problems that address material covered in the midterm exams, please refer to the Midterm Review #1 and Midterm Review #2.   A quick reminder: The last class session on Monday, August 10, will be a review session. Usually this will be a work day for you to work through some problems together to prepare for the exam. This is also a great opportunity for you to ask questions about anything that is not clear to you!    Orthogonality   Let , , and . Determine whether this set an orthogonal set. Why or why not?   Nope     Let , , and . Is this set an orthogonal set? Why or why not?   Nope     Let , , and . Is this set an orthogonal set? Why or why not?   Yep     Let , , and . Is this set an orthogonal set? Why or why not?  Is this set an orthonormal set? If not, normalize these vectors to create an orthonormal set?   Yep to the orthogonal set and nope to the orthonormal set.  The normalized version is       Column Space & Null Space   Let .   Find the dimension of .    Find the dimension of .       and      Let .   Find the dimension of .    Find the dimension of .       and      Let be an  invertible matrix.   What is the dimension of ?    What is the dimension of ?       and    P.S: the matrix in the previous exercise is invertible, so you see that every column has a pivot position (and hence ). By the Rank Nullity Theorem, .      Eigen-related Stuff   Let . Find all the eigenvalues of this matrix, and determine the corresponding eigenspace.   The eigenvalue is , with the multiplicity of .  Its corresponding eigenspace is      Let . Find all the eigenvalues of this matrix.   The eigenvalues are (with the multiplicity of ) and (with the multiplicity of )     Diagonalize the matrix if possible. If not, state why.   Yep, is diagonalizable.   and      Diagonalize the matrix if possible. If not, state why.   Yep is diagonalizable.   and      Diagonalize the matrix if possible. If not, state why.   Nope is not diagonalizable.     "
+  "body": " Final Review   The final exam will be cumulative, which means it is a fair shot for me to ask anything we covered this term on the final exam (minus the abstract vector space thing in the last chapter). Below are the sections we covered after the two midterm exams:    Orthogonality     Rank of a Matrix     Eigenvalues and Eigenvectors     Diagonalization   On this page, you will find review problems that addresses the aforementioned sections. The final answers are included for each problem. Make sure you spend some time working through these problems and understanding how things work!   Note: For review problems that address material covered in the midterm exams, please refer to the Midterm Review #1 and Midterm Review #2.   A quick reminder: The last class session on Monday, August 10, will be a review session. Usually this will be a work day for you to work through some problems together to prepare for the exam. This is also a great opportunity for you to ask questions about anything that is not clear to you!    Orthogonality   Let , , and . Determine whether this set an orthogonal set. Why or why not?   Nope     Let , , and . Is this set an orthogonal set? Why or why not?   Nope     Let , , and . Is this set an orthogonal set? Why or why not?   Yep     Let , , and . Is this set an orthogonal set? Why or why not?  Is this set an orthonormal set? If not, normalize these vectors to create an orthonormal set?   Yep to the orthogonal set and nope to the orthonormal set.  The normalized version is       Column Space & Null Space   Let .   Find the dimension of .    Find the dimension of .       and      Let .   Find the dimension of .    Find the dimension of .       and      Let be an  invertible matrix.   What is the dimension of ?    What is the dimension of ?       and    P.S: the matrix in the previous exercise is invertible, so you see that every column has a pivot position (and hence ). By the Rank Nullity Theorem, .      Eigen-related Stuff   Let . Find all the eigenvalues of this matrix, and determine the corresponding eigenspace.   The eigenvalue is , with the multiplicity of .  Its corresponding eigenspace is      Let . Find all the eigenvalues of this matrix.   The eigenvalues are (with the multiplicity of ) and (with the multiplicity of )     Diagonalize the matrix if possible. If not, state why.   Yep, is diagonalizable.   and      Diagonalize the matrix if possible. If not, state why.   Yep is diagonalizable.   and      Diagonalize the matrix if possible. If not, state why.   Nope is not diagonalizable.     For your practice (and also to give you an idea of what the exam will be like), you can find the final exam Richard gave to his MTH 261 last term. Feel free to use it as a practice run!   Richard's MTH 261 Final Exam in Spring 2026 [ Click me to see the solution!]    "
 },
 {
   "id": "ws-Orthogonality-2",
   "level": "2",
   "url": "secA3-FinalReview.html#ws-Orthogonality-2",
   "type": "Worksheet Exercise",
-  "number": "1",
+  "number": "A.3.1",
   "title": "",
   "body": " Let , , and . Determine whether this set an orthogonal set. Why or why not?   Nope   "
 },
@@ -3542,7 +3542,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-Orthogonality-3",
   "type": "Worksheet Exercise",
-  "number": "2",
+  "number": "A.3.2",
   "title": "",
   "body": " Let , , and . Is this set an orthogonal set? Why or why not?   Nope   "
 },
@@ -3551,7 +3551,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-Orthogonality-4",
   "type": "Worksheet Exercise",
-  "number": "3",
+  "number": "A.3.3",
   "title": "",
   "body": " Let , , and . Is this set an orthogonal set? Why or why not?   Yep   "
 },
@@ -3560,7 +3560,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-Orthogonality-5",
   "type": "Worksheet Exercise",
-  "number": "4",
+  "number": "A.3.4",
   "title": "",
   "body": " Let , , and . Is this set an orthogonal set? Why or why not?  Is this set an orthonormal set? If not, normalize these vectors to create an orthonormal set?   Yep to the orthogonal set and nope to the orthonormal set.  The normalized version is    "
 },
@@ -3569,7 +3569,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-RankNullity-2",
   "type": "Worksheet Exercise",
-  "number": "1",
+  "number": "A.3.1",
   "title": "",
   "body": " Let .   Find the dimension of .    Find the dimension of .       and    "
 },
@@ -3578,7 +3578,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-RankNullity-3",
   "type": "Worksheet Exercise",
-  "number": "2",
+  "number": "A.3.2",
   "title": "",
   "body": " Let .   Find the dimension of .    Find the dimension of .       and    "
 },
@@ -3587,7 +3587,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-RankNullity-4",
   "type": "Worksheet Exercise",
-  "number": "3",
+  "number": "A.3.3",
   "title": "",
   "body": " Let be an  invertible matrix.   What is the dimension of ?    What is the dimension of ?       and    P.S: the matrix in the previous exercise is invertible, so you see that every column has a pivot position (and hence ). By the Rank Nullity Theorem, .   "
 },
@@ -3596,7 +3596,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-FinalReview-EigenStuff-2",
   "type": "Worksheet Exercise",
-  "number": "1",
+  "number": "A.3.1",
   "title": "",
   "body": " Let . Find all the eigenvalues of this matrix, and determine the corresponding eigenspace.   The eigenvalue is , with the multiplicity of .  Its corresponding eigenspace is    "
 },
@@ -3605,7 +3605,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-FinalReview-EigenStuff-3",
   "type": "Worksheet Exercise",
-  "number": "2",
+  "number": "A.3.2",
   "title": "",
   "body": " Let . Find all the eigenvalues of this matrix.   The eigenvalues are (with the multiplicity of ) and (with the multiplicity of )   "
 },
@@ -3614,7 +3614,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-FinalReview-EigenStuff-4",
   "type": "Worksheet Exercise",
-  "number": "3",
+  "number": "A.3.3",
   "title": "",
   "body": " Diagonalize the matrix if possible. If not, state why.   Yep, is diagonalizable.   and    "
 },
@@ -3623,7 +3623,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-FinalReview-EigenStuff-5",
   "type": "Worksheet Exercise",
-  "number": "4",
+  "number": "A.3.4",
   "title": "",
   "body": " Diagonalize the matrix if possible. If not, state why.   Yep is diagonalizable.   and    "
 },
@@ -3632,9 +3632,18 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "secA3-FinalReview.html#ws-FinalReview-EigenStuff-6",
   "type": "Worksheet Exercise",
-  "number": "5",
+  "number": "A.3.5",
   "title": "",
   "body": " Diagonalize the matrix if possible. If not, state why.   Nope is not diagonalizable.   "
+},
+{
+  "id": "secA3-FinalReview-7",
+  "level": "2",
+  "url": "secA3-FinalReview.html#secA3-FinalReview-7",
+  "type": "Figure",
+  "number": "A.3.1",
+  "title": "",
+  "body": " Richard's MTH 261 Final Exam in Spring 2026 [ Click me to see the solution!]   "
 },
 {
   "id": "backmatter-2",
