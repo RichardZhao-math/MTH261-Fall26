@@ -278,4 +278,14 @@
         </exercise>
     </worksheet>
 
+    <p>
+        For your practice (and also to give you an idea of what the exam will be like), you can find the final exam Richard gave to his MTH 261 last term. 
+        Feel free to use it as a practice run! 
+    </p>
+
+    <figure>
+      <caption>Richard's MTH 261 Final Exam in Spring 2026 [<url href="https://drive.google.com/file/d/1xzMba6vpJK3qVko9IBAgi9ZEU9So9Ixe/view?usp=sharing">Click me</url> to see the solution!]</caption>
+      <interactive iframe="MTH261_Spring26_Final.pdf" width="100%" aspect="8.5:11" />
+    </figure>
+
 </section>
