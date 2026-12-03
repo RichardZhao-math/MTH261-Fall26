@@ -386,7 +386,7 @@
             <ul marker="">
                 <li>
                     <p>
-                        This output matrix would be represented by <m>(0,0,0,1,0,0)</m>  
+                        This output matrix would be represented by <m>(0,0,1,0,0,0)</m>  
                     </p>
                 </li>
             </ul>
